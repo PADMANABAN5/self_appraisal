@@ -1,0 +1,89 @@
+/* MyForm.css */
+.my-form-container {
+  padding: 2rem;
+  background-color: #f8f9fa; /* Light background for contrast */
+  min-height: 100vh; /* Full viewport height */
+}
+
+.my-form-card {
+  border-radius: 10px;
+  background-color: #ffffff;
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px; /* Constrain card width for desktop */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #555;
+}
+
+.form-control {
+  font-size: 1rem;
+  padding: 0.75rem;
+  border-radius: 5px;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.btn-primary {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.btn-outline-secondary {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.alert {
+  font-size: 0.9rem;
+  padding: 0.75rem;
+  border-radius: 5px;
+}
+
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Ensure buttons are properly spaced */
+.d-flex {
+  gap: 1rem;
+}
+
+/* Adjust input for OTP to look better on desktop */
+input.text-center {
+  letter-spacing: 0.2rem;
+  font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .my-form-card {
+    padding: 1.5rem;
+    max-width: 100%;
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+  }
+
+  .btn-primary,
+  .btn-outline-secondary {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
